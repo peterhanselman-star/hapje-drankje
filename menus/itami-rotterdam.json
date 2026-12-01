@@ -1,0 +1,807 @@
+{
+ "name": "Restaurant Itami",
+ "source": "https://www.restaurantitami.com/menu ; https://www.restaurantitami.com/_files/ugd/086549_fece3a923b1f4a16ab888f5de81bcd5e.pdf (MENU ITAMI MAY 2024, sushi & teppanyaki, pdf 12 apr 2024, nog de actuele download op 1 dec 2026, sha256 ongewijzigd t.o.v. 23 nov 2026); https://www.restaurantitami.com/_files/ugd/086549_39f0d2cb34b7421a81b3f1d2b73438e6.pdf (3-gangen keuzemenu / chef's menu, pdf 14 mrt 2024, \"Download Menukaart\" op dezelfde pagina, eveneens ongewijzigd op 1 dec 2026)",
+ "retrieved": "2026-12-01",
+ "items": [
+  {
+   "name": "3 gangen keuzemenu, voorgerecht + hoofdgerecht + dessert (per persoon)",
+   "price": 45.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Oishii, 4 gangen menu (per persoon)",
+   "price": 55.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Suiko, 5 gangen menu (per persoon)",
+   "price": 65.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Sano No Mikoto, 5 gangen menu inclusief Wagyu beef (per persoon)",
+   "price": 95.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S1 Dragon-Roll - krokante garnalen met avocado (4 st.)",
+   "price": 11.5,
+   "cat": "voor"
+  },
+  {
+   "name": "S1 Dragon-Roll - krokante garnalen met avocado (8 st.)",
+   "price": 22.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S2 Red Dragon-Roll - krokante garnalen met avocado en wagyu rib-eye (4 st.)",
+   "price": 17.5,
+   "cat": "voor"
+  },
+  {
+   "name": "S2 Red Dragon-Roll - krokante garnalen met avocado en wagyu rib-eye (8 st.)",
+   "price": 34.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S3 Dubbel Dragon-Roll - garnalen met avocado en spicy mayonaise (4 st.)",
+   "price": 14.5,
+   "cat": "voor"
+  },
+  {
+   "name": "S3 Dubbel Dragon-Roll - garnalen met avocado en spicy mayonaise (8 st.)",
+   "price": 28.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S4 Maguro Royal - tonijn en stukjes tonijn en spicy kimchi-saus (4 st.)",
+   "price": 13.0,
+   "cat": "voor"
+  },
+  {
+   "name": "S4 Maguro Royal - tonijn en stukjes tonijn en spicy kimchi-saus (8 st.)",
+   "price": 26.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S5 Sake Asperges-Roll - licht gegrilde zalm, asperges en Tzar kaviaar (4 st.)",
+   "price": 13.0,
+   "cat": "voor"
+  },
+  {
+   "name": "S5 Sake Asperges-Roll - licht gegrilde zalm, asperges en Tzar kaviaar (8 st.)",
+   "price": 24.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S5A Sake Cheese Maki - licht gegrilde zalm met roomkaas (4 st.)",
+   "price": 12.0,
+   "cat": "voor"
+  },
+  {
+   "name": "S5A Sake Cheese Maki - licht gegrilde zalm met roomkaas (8 st.)",
+   "price": 23.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S6 Crunchy Maguro Roll - krokante maki met tonijn en avocado (4 st.)",
+   "price": 10.5,
+   "cat": "voor"
+  },
+  {
+   "name": "S6 Crunchy Maguro Roll - krokante maki met tonijn en avocado (8 st.)",
+   "price": 20.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S7 Unagi-Roll Royal - gegrilde paling met avocado (4 st.)",
+   "price": 14.0,
+   "cat": "voor"
+  },
+  {
+   "name": "S7 Unagi-Roll Royal - gegrilde paling met avocado (8 st.)",
+   "price": 26.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S8 Hotategai-Roll - verse coquilles, asperges en kaviaar (4 st.)",
+   "price": 14.5,
+   "cat": "voor"
+  },
+  {
+   "name": "S8 Hotategai-Roll - verse coquilles, asperges en kaviaar (8 st.)",
+   "price": 28.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S9 Rainbow Roll - gevuld met zalmsalade, omhuld met drie soorten vis (4 st.)",
+   "price": 12.5,
+   "cat": "voor"
+  },
+  {
+   "name": "S9 Rainbow Roll - gevuld met zalmsalade, omhuld met drie soorten vis (8 st.)",
+   "price": 24.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S10 Wagyu Roll - groenten, komkommer en avocado, omhuld met wagyu ribeye (4 st.)",
+   "price": 15.0,
+   "cat": "voor"
+  },
+  {
+   "name": "S10 Wagyu Roll - groenten, komkommer en avocado, omhuld met wagyu ribeye (8 st.)",
+   "price": 29.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S11 Taraba Kani Maki - gegratineerde king crab en massago (4 st.)",
+   "price": 17.5,
+   "cat": "voor"
+  },
+  {
+   "name": "S11 Taraba Kani Maki - gegratineerde king crab en massago (8 st.)",
+   "price": 34.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S12 King Crab California Maki - king crab, avocado, komkommer en massago (4 st.)",
+   "price": 16.0,
+   "cat": "voor"
+  },
+  {
+   "name": "S12 King Crab California Maki - king crab, avocado, komkommer en massago (8 st.)",
+   "price": 31.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S13 Wagyu Ribeye Nigiri (per stuk)",
+   "price": 11.5,
+   "cat": "voor"
+  },
+  {
+   "name": "S13A Wagyu Beef Nigiri (per stuk)",
+   "price": 9.0,
+   "cat": "voor"
+  },
+  {
+   "name": "S15 Battera Hotategai/Sake - coquilles en zalm (6 st.)",
+   "price": 28.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S16 Battera Spicy salmon - licht geflambeerde zalm, spicy mayonaise (6 st.)",
+   "price": 25.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "S17 Battera Hamachi/Maguro - geelstaart koningsvis en tonijn (6 st.)",
+   "price": 27.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Wagyu Usuyaki - ribeye rol gevuld met bosui, knoflook en shiitake (per rol)",
+   "price": 18.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "A5 Kobe Wagyu Usuyaki - ribeye rol gevuld met bosui, knoflook en shiitake (per rol)",
+   "price": 22.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Kamo Foie Gras - eendenborst met ganzenlever",
+   "price": 30.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Gindara Saiko Yaki - gegrilde zwarte kabeljauw",
+   "price": 28.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Wagyu Ossenhaas (100 gram)",
+   "price": 59.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Wagyu ribeye (200 gram)",
+   "price": 110.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "01 Sake sashimi - zalm (4 st.)",
+   "price": 9.5,
+   "cat": "voor"
+  },
+  {
+   "name": "02 Tai sashimi - zeebrasem (4 st.)",
+   "price": 9.5,
+   "cat": "voor"
+  },
+  {
+   "name": "03 Maguro sashimi - tonijn (4 st.)",
+   "price": 10.0,
+   "cat": "voor"
+  },
+  {
+   "name": "04 Hamachi sashimi - geelstaart vis (4 st.)",
+   "price": 12.0,
+   "cat": "voor"
+  },
+  {
+   "name": "05 Hotategai sashimi - coquilles (4 st.)",
+   "price": 13.0,
+   "cat": "voor"
+  },
+  {
+   "name": "06 Hamachi Jalapeño - geelstaart vis",
+   "price": 23.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "07 Sashimi Moriawase - assortiment van verschillende soorten sashimi",
+   "price": 29.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "08 Sushi & Maki - assortiment van verschillende soorten sushi",
+   "price": 32.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Gillardeau no. 4 (3 stuks)",
+   "price": 16.5,
+   "cat": "voor"
+  },
+  {
+   "name": "Gillardeau no. 4, half dozijn (6 stuks)",
+   "price": 32.5,
+   "cat": "voor"
+  },
+  {
+   "name": "09 Spicy Sake Gunkan - zalm (per stuk)",
+   "price": 3.5,
+   "cat": "voor"
+  },
+  {
+   "name": "10 California Gunkan - krab en avocado (per stuk)",
+   "price": 2.8,
+   "cat": "voor"
+  },
+  {
+   "name": "11 Tobiko Gunkan - flying fish kaviaar (per stuk)",
+   "price": 2.8,
+   "cat": "voor"
+  },
+  {
+   "name": "12 Spicy Tuna Gunkan - tonijn (per stuk)",
+   "price": 3.8,
+   "cat": "voor"
+  },
+  {
+   "name": "13 Ikura Gunkan - zalmkaviaar (per stuk)",
+   "price": 3.5,
+   "cat": "voor"
+  },
+  {
+   "name": "14 Spicy Hamachi Gunkan - geelstaart vis (per stuk)",
+   "price": 4.5,
+   "cat": "voor"
+  },
+  {
+   "name": "17 Aburi Sake nigiri - gegrilde zalm (per stuk)",
+   "price": 3.6,
+   "cat": "voor"
+  },
+  {
+   "name": "18 Hamachi nigiri - geelstaart vis (per stuk)",
+   "price": 4.2,
+   "cat": "voor"
+  },
+  {
+   "name": "19 Aburi Hotategai nigiri - gegrilde coquille (per stuk)",
+   "price": 5.0,
+   "cat": "voor"
+  },
+  {
+   "name": "20 Hotategai nigiri - coquille (per stuk)",
+   "price": 4.8,
+   "cat": "voor"
+  },
+  {
+   "name": "21 Maguro nigiri - tonijn (per stuk)",
+   "price": 3.8,
+   "cat": "voor"
+  },
+  {
+   "name": "22 Aburi Maguro nigiri - gegrilde tonijn (per stuk)",
+   "price": 3.9,
+   "cat": "voor"
+  },
+  {
+   "name": "23 Sake nigiri - zalm (per stuk)",
+   "price": 3.5,
+   "cat": "voor"
+  },
+  {
+   "name": "24 Sake Tobiko nigiri - zalm en flying fish kaviaar (per stuk)",
+   "price": 4.5,
+   "cat": "voor"
+  },
+  {
+   "name": "25 Tai nigiri - zeebrasem (per stuk)",
+   "price": 3.0,
+   "cat": "voor"
+  },
+  {
+   "name": "26 Kani nigiri - krabstick (per stuk)",
+   "price": 2.9,
+   "cat": "voor"
+  },
+  {
+   "name": "27 Unagi nigiri - paling (per stuk)",
+   "price": 3.9,
+   "cat": "voor"
+  },
+  {
+   "name": "30 Tekka Maki - tonijn (rol 6 st.)",
+   "price": 8.0,
+   "cat": "voor"
+  },
+  {
+   "name": "31 Sake Maki - zalm (rol 6 st.)",
+   "price": 7.5,
+   "cat": "voor"
+  },
+  {
+   "name": "32 Kani Maki - krabstick (rol 6 st.)",
+   "price": 6.5,
+   "cat": "voor"
+  },
+  {
+   "name": "33 Unagi Maki - paling (rol 6 st.)",
+   "price": 9.5,
+   "cat": "voor"
+  },
+  {
+   "name": "34 Hamachi Maki - geelstaart vis (rol 6 st.)",
+   "price": 10.5,
+   "cat": "voor"
+  },
+  {
+   "name": "35 Avocado Maki (rol 6 st.)",
+   "price": 6.5,
+   "cat": "voor"
+  },
+  {
+   "name": "36 Kappa Maki - komkommer (rol 6 st.)",
+   "price": 6.0,
+   "cat": "voor"
+  },
+  {
+   "name": "37 Tamago Maki - zoete omelet met sesam, ingelegde daikon radijs (rol 6 st.)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "39 California Roll - krabstick, avocado (4 st.)",
+   "price": 8.0,
+   "cat": "voor"
+  },
+  {
+   "name": "39 California Roll - krabstick, avocado (8 st.)",
+   "price": 15.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "39 California Roll - krabstick, avocado (temaki)",
+   "price": 6.5,
+   "cat": "voor"
+  },
+  {
+   "name": "40 Sake Avocado Roll - zalm, avocado (4 st.)",
+   "price": 9.0,
+   "cat": "voor"
+  },
+  {
+   "name": "40 Sake Avocado Roll - zalm, avocado (8 st.)",
+   "price": 17.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "40 Sake Avocado Roll - zalm, avocado (temaki)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "41 Maguro Avocado Roll - tonijn, avocado (4 st.)",
+   "price": 10.0,
+   "cat": "voor"
+  },
+  {
+   "name": "41 Maguro Avocado Roll - tonijn, avocado (8 st.)",
+   "price": 19.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "41 Maguro Avocado Roll - tonijn, avocado (temaki)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "42 Tempura Ebi Roll - tempura garnaal (4 st.)",
+   "price": 10.0,
+   "cat": "voor"
+  },
+  {
+   "name": "42 Tempura Ebi Roll - tempura garnaal (8 st.)",
+   "price": 19.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "42 Tempura Ebi Roll - tempura garnaal (temaki)",
+   "price": 7.5,
+   "cat": "voor"
+  },
+  {
+   "name": "43 Tempura Tori Roll - gefrituurde kip (4 st.)",
+   "price": 9.0,
+   "cat": "voor"
+  },
+  {
+   "name": "43 Tempura Tori Roll - gefrituurde kip (8 st.)",
+   "price": 17.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "43 Tempura Tori Roll - gefrituurde kip (temaki)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "44 Tournedos Roll - ossenhaas en sesam (4 st.)",
+   "price": 9.5,
+   "cat": "voor"
+  },
+  {
+   "name": "44 Tournedos Roll - ossenhaas en sesam (8 st.)",
+   "price": 18.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "44 Tournedos Roll - ossenhaas en sesam (temaki)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "45 Unagi Roll - gegrilde paling (4 st.)",
+   "price": 9.5,
+   "cat": "voor"
+  },
+  {
+   "name": "45 Unagi Roll - gegrilde paling (8 st.)",
+   "price": 18.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "45 Unagi Roll - gegrilde paling (temaki)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "46 Tempura Soft Shell Crab Roll (4 st.)",
+   "price": 13.0,
+   "cat": "voor"
+  },
+  {
+   "name": "46 Tempura Soft Shell Crab Roll (8 st.)",
+   "price": 25.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "46 Tempura Soft Shell Crab Roll (temaki)",
+   "price": 9.5,
+   "cat": "voor"
+  },
+  {
+   "name": "47 Gyoza Tori - kippasteitjes (4 st.)",
+   "price": 8.5,
+   "cat": "voor"
+  },
+  {
+   "name": "48 Gyoza - vleespasteitjes (4 st.)",
+   "price": 8.5,
+   "cat": "voor"
+  },
+  {
+   "name": "49 Ebi Panko - gefrituurde krokante garnalen (3 st.)",
+   "price": 8.25,
+   "cat": "voor"
+  },
+  {
+   "name": "50 Ebi Tempura - gefrituurde garnalen in tempuradeeg (2 st.)",
+   "price": 13.5,
+   "cat": "voor"
+  },
+  {
+   "name": "51 Yakitori - kipspiesje met teriyakisaus (2 st.)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "52 Coquilles met creamy kimchi-saus",
+   "price": 11.5,
+   "cat": "voor"
+  },
+  {
+   "name": "53 Rock Shrimps - gefrituurde garnalen met creamy spicy saus (5 st.)",
+   "price": 16.0,
+   "cat": "voor"
+  },
+  {
+   "name": "54 Kohitsuji - gegrilde lamsrack (2 st.)",
+   "price": 14.0,
+   "cat": "voor"
+  },
+  {
+   "name": "55 Usuyaki - gevuld ribeyerol met bosui en knoflook (2 st.)",
+   "price": 11.5,
+   "cat": "voor"
+  },
+  {
+   "name": "56 Yakibuta - gevuld Iberico-lende rol met champignons en uien (2 st.)",
+   "price": 12.5,
+   "cat": "voor"
+  },
+  {
+   "name": "56a Tuna Taco - tonijnblokjes met spicy mayonaise en avocado",
+   "price": 17.5,
+   "cat": "voor"
+  },
+  {
+   "name": "57 Tuna Tataki - licht gegrilde tonijn",
+   "price": 17.5,
+   "cat": "voor"
+  },
+  {
+   "name": "58 Sake Tataki - licht gegrilde zalm",
+   "price": 13.5,
+   "cat": "voor"
+  },
+  {
+   "name": "59 Beef Tataki - carpaccio van licht gegrilde beef op Japanse wijze",
+   "price": 14.5,
+   "cat": "voor"
+  },
+  {
+   "name": "60 Sake - gegrilde zalm",
+   "price": 12.5,
+   "cat": "voor"
+  },
+  {
+   "name": "61 Tori Teriyaki - gegrilde kippendijenfilet met teriyakisaus",
+   "price": 12.0,
+   "cat": "voor"
+  },
+  {
+   "name": "62 Ika Teppanyaki - gegrilde sepia",
+   "price": 17.5,
+   "cat": "voor"
+  },
+  {
+   "name": "63 Ebi - gegrilde garnalen met misosaus",
+   "price": 18.0,
+   "cat": "voor"
+  },
+  {
+   "name": "64 Gyu-Niku - gegrilde ossenhaas",
+   "price": 21.5,
+   "cat": "voor"
+  },
+  {
+   "name": "65 Yaki Meshi - gebakken rijst",
+   "price": 6.0,
+   "cat": "bij"
+  },
+  {
+   "name": "66 Yaki Udon - gebakken Japanse bami",
+   "price": 6.5,
+   "cat": "bij"
+  },
+  {
+   "name": "67 Miso soep (vegetarisch)",
+   "price": 6.0,
+   "cat": "voor"
+  },
+  {
+   "name": "68 Edamame - sojabonen (vegetarisch)",
+   "price": 6.9,
+   "cat": "voor"
+  },
+  {
+   "name": "68A Spicy Edamame - pittige sojabonen (vegetarisch)",
+   "price": 8.5,
+   "cat": "voor"
+  },
+  {
+   "name": "69 Chuka Wakame - zeewiersalade (vegetarisch)",
+   "price": 6.5,
+   "cat": "voor"
+  },
+  {
+   "name": "70 Tofu Dengaku - gefrituurde tofu (vegetarisch)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "71 Yaki Mushrooms - champignons (vegetarisch)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "72 Yaki Mori - courgette (vegetarisch)",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "73 Gyoza - vegetarische pasteitjes",
+   "price": 6.5,
+   "cat": "voor"
+  },
+  {
+   "name": "74 Vega Yakitori - vega spies met teriyakisaus",
+   "price": 7.0,
+   "cat": "voor"
+  },
+  {
+   "name": "75 Yasai Tempura - gefrituurde groenten (vegetarisch)",
+   "price": 12.0,
+   "cat": "voor"
+  },
+  {
+   "name": "76 Yasai Salade (vegetarisch)",
+   "price": 11.5,
+   "cat": "voor"
+  },
+  {
+   "name": "77 Tamago nigiri - zoete omelet (per stuk, vegetarisch)",
+   "price": 3.0,
+   "cat": "voor"
+  },
+  {
+   "name": "78 Inari nigiri - gefrituurde zoete tofu (per stuk, vegetarisch)",
+   "price": 3.5,
+   "cat": "voor"
+  },
+  {
+   "name": "79 Avocado nigiri (per stuk, vegetarisch)",
+   "price": 2.8,
+   "cat": "voor"
+  },
+  {
+   "name": "80 Asperges nigiri (per stuk, vegetarisch)",
+   "price": 2.8,
+   "cat": "voor"
+  },
+  {
+   "name": "81 Corn Avocado Gunkan (per stuk, vegetarisch)",
+   "price": 3.0,
+   "cat": "voor"
+  },
+  {
+   "name": "82 Chuka Wakame Gunkan (per stuk, vegetarisch)",
+   "price": 3.8,
+   "cat": "voor"
+  },
+  {
+   "name": "83 Inari Roll - zeewier, groenten en gefrituurde zoete tofu (4 st., vegetarisch)",
+   "price": 8.5,
+   "cat": "voor"
+  },
+  {
+   "name": "83 Inari Roll - zeewier, groenten en gefrituurde zoete tofu (8 st., vegetarisch)",
+   "price": 16.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "84 Vegetable Roll - groenten, avocado, mayonaise en tempuravlokken (4 st., vegetarisch)",
+   "price": 8.5,
+   "cat": "voor"
+  },
+  {
+   "name": "84 Vegetable Roll - groenten, avocado, mayonaise en tempuravlokken (8 st., vegetarisch)",
+   "price": 16.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "85 Spicy Yasai Roll - paprika, tempura-asperges, avocado en spicy mayonaise (4 st., vegetarisch)",
+   "price": 9.0,
+   "cat": "voor"
+  },
+  {
+   "name": "85 Spicy Yasai Roll - paprika, tempura-asperges, avocado en spicy mayonaise (8 st., vegetarisch)",
+   "price": 17.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "86 Crispy Tamago Roll - zoete omelet, avocado en tempuravlokken (4 st., vegetarisch)",
+   "price": 8.5,
+   "cat": "voor"
+  },
+  {
+   "name": "86 Crispy Tamago Roll - zoete omelet, avocado en tempuravlokken (8 st., vegetarisch)",
+   "price": 16.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Sake Sarada - zalmsalade",
+   "price": 13.5,
+   "cat": "voor"
+  },
+  {
+   "name": "Hotategai - licht gegrilde coquilles in soja-sakesaus",
+   "price": 15.0,
+   "cat": "voor"
+  },
+  {
+   "name": "Sushi & Sashimi - mix sushi (3 st.) en zalm sashimi (2 st.)",
+   "price": 14.5,
+   "cat": "voor"
+  },
+  {
+   "name": "Sake - gegrilde zalm in speciale saus van de chef (teppanyaki, met witte rijst)",
+   "price": 26.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Ebi - gegrilde garnalen, afgeblust met sake (teppanyaki, met witte rijst)",
+   "price": 28.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Ohy'o - gegrilde heilbot, afgeblust met sake (teppanyaki, met witte rijst)",
+   "price": 25.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Suzuki - op huid gebakken zeebaars, afgeblust met sake (teppanyaki, met witte rijst)",
+   "price": 25.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Gyu-Niku - ossenhaas met knoflook, geflambeerd met cognac (teppanyaki, met witte rijst)",
+   "price": 27.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Usuyaki - beef rollen met lente-ui en knoflook (teppanyaki, met witte rijst)",
+   "price": 26.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Tori - kipdijenfilet met teriyakisaus (teppanyaki, met witte rijst)",
+   "price": 24.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Kohitsuji - lamsracks met Japanse zoete zwarte pepersaus (teppanyaki, met witte rijst)",
+   "price": 28.5,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Kamo-Niku - eendenborstfilet (teppanyaki, met witte rijst)",
+   "price": 25.0,
+   "cat": "hoofd"
+  },
+  {
+   "name": "Yaki Meshi, gebakken rijst in plaats van witte rijst (bij teppanyaki)",
+   "price": 4.0,
+   "cat": "bij"
+  },
+  {
+   "name": "Yaki Udon, gebakken Japanse bami in plaats van witte rijst (bij teppanyaki)",
+   "price": 4.5,
+   "cat": "bij"
+  }
+ ]
+}

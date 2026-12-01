@@ -43,6 +43,13 @@
       "file": "menus/de-lage-vuursche.json"
     },
     {
+      "id": "itami-rotterdam",
+      "name": "Restaurant Itami",
+      "place": "Rotterdam",
+      "retrieved": "2026-12-01",
+      "file": "menus/itami-rotterdam.json"
+    },
+    {
       "id": "vuur-baarn",
       "name": "Restaurant Vuur",
       "place": "Baarn",
